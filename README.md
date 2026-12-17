@@ -26,16 +26,17 @@ Portfólio desenvolvido durante a formação Front-end do Programa Trilhas, com 
 
 Clone o repositório:
 
-    git clone https://github.com/ssalmeida-sara/Reposit-rio.git
+    git clone https://github.com/ssalmeida-sara/Portfolio-Sara.git
 
 Abra o arquivo index.html no navegador ou utilize a extensão Live Server do VS Code.
 
 ## Portfólio online
 
-https://ssalmeida-sara.github.io/Reposit-rio/
+https://ssalmeida-sara.github.io/Portfolio-Sara/
 
 ## Autora
 
 Sara Sousa 
 
 GitHub: https://github.com/ssalmeida-sara
+
